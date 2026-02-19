@@ -1,3 +1,4 @@
+import 'dotenv/config'
 import sequelize, { initDatabase } from './lib/db.js'
 import { User } from './lib/models/index.js'
 
