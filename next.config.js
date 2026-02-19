@@ -4,8 +4,7 @@ const nextConfig = {
     unoptimized: true,
   },
   experimental: {
-    // Remove if not using Server Components
-    serverComponentsExternalPackages: ['mongodb'],
+    serverComponentsExternalPackages: ['sequelize', 'pg', 'pg-hstore', 'bcrypt'],
   },
   webpack(config, { dev }) {
     if (dev) {
